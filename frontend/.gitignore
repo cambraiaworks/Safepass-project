@@ -1,14 +1,4 @@
-node_modules/
-.next/
-coverage/
-.turbo/
-dist/
-out/
 
-# Environment secrets
-.env*
-!.env.example
-
-# TypeScript / build artifacts
-next-env.d.ts
-*.tsbuildinfo
+# Dados locais da API temporária
+backend/data/*.json
+!backend/data/.gitkeep
